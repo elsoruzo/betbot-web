@@ -1,1 +1,1 @@
-window.BETBOT_API_BASE = "https://xkrck4-ip-87-252-237-169.tunnelmole.net";
+window.BETBOT_API_BASE = "https://f100605203ef7f.app.lhr.life";
